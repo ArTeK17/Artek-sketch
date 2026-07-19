@@ -1,0 +1,17 @@
+{
+  "name": "paintapp",
+  "version": "1.0.0",
+  "description": "Une application de dessin moderne avec déplacement de formes, zoom, annuler/refaire",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  },
+  "keywords": ["drawing", "paint", "canvas"],
+  "author": "",
+  "license": "MIT"
+}

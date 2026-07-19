@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artek-sketch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Artek-sketch</h1>
+            <p>Dessinez, prenez des notes et créez facilement</p>
+        </header>
+
+        <div class="toolbar">
+            <div class="tool-group">
+                <button class="tool-btn active" data-tool="pencil" title="Crayon">✏️</button>
+                <button class="tool-btn" data-tool="brush" title="Pinceau">🖌️</button>
+                <button class="tool-btn" data-tool="eraser" title="Gomme">🧽</button>
+                <button class="tool-btn" data-tool="text" title="Texte">🔤</button>
+            </div>
+
+            <div class="tool-group">
+                <button class="tool-btn" data-tool="select" title="Sélectionner/Déplacer">🖱️</button>
+                <button class="tool-btn" data-tool="rectangle" title="Rectangle">🔲</button>
+                <button class="tool-btn" data-tool="circle" title="Cercle">⭕</button>
+                <button class="tool-btn" data-tool="line" title="Ligne">➖</button>
+            </div>
+
+            <div class="tool-group">
+                <input type="color" id="colorPicker" value="#000000" title="Couleur">
+                <input type="range" id="sizeSlider" min="1" max="50" value="5" title="Taille">
+                <label for="sizeSlider">Taille: <span id="sizeValue">5</span>px</label>
+            </div>
+
+            <div class="tool-group">
+                <button class="tool-btn" id="undoBtn" title="Annuler (Ctrl+Z)">↩️</button>
+                <button class="tool-btn" id="redoBtn" title="Rétablir (Ctrl+Y)">↪️</button>
+                <button class="tool-btn" id="zoomInBtn" title="Zoom avant (+)">🔍+</button>
+                <button class="tool-btn" id="zoomOutBtn" title="Zoom arrière (-)">🔍−</button>
+                <button class="tool-btn" id="clearBtn" title="Effacer tout">🗑️</button>
+                <button class="tool-btn" id="saveBtn" title="Sauvegarder">💾</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="paintCanvas"></canvas>
+        </div>
+
+        <footer>
+            <p>Artek-sketch - Application de dessin moderne et fluide</p>
+        </footer>
+    </div>
+
+    <script src="/src/main.js" type="module"></script>
+</body>
+</html>
